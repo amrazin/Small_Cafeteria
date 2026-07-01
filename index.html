@@ -3,23 +3,53 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Small Cafeteria</title>
+    <title>Cafe Hub</title>
+    <link rel="stylesheet" href="style.css">
 </head>
 <body>
-    <div class="menu-container">
-  <div class="menu-item">
-    <h3>Green Tea</h3>
-    <p>Freshly brewed organic matcha.</p>
-  </div>
-  <div class="menu-item">
-    <h3>Milk Tea</h3>
-    <p>Classic brown  milk tea.</p>
-  </div>
-  <div class="menu-item">
-    <h3>Chocolate Coffee</h3>
-    <p>Rich espresso with dark mocha.</p>
-  </div>
-</div>
+
+    <header class="hero">
+        <div class="hero-content">
+            <h1>Welcome to Cafe Hub</h1>
+            <p>Freshly brewed happiness in every single cup.</p>
+            <a href="#menu" class="btn">Check Our Menu</a>
+        </div>
+    </header>
+
+    <main id="menu" class="menu-section">
+        <div class="container">
+            <ul class="menu-grid">
+                
+                <li class="menu-card green-tea">
+                    <div class="image-wrapper">
+                        <img src="images/greenTea.jpg" alt="Green Tea">
+                    </div>
+                    <h3>Green Tea</h3>
+                    <p class="description">Sreemangal’s finest organic handpicked leaves. Crisp, earthy, and pure.</p>
+                    <p class="price">25 <span>৳</span></p>
+                </li>
+
+                <li class="menu-card milk-tea">
+                    <div class="image-wrapper">
+                        <img src="images/milkTea.jpg" alt="Milk Tea">
+                    </div>
+                    <h3>Milk Tea</h3>
+                    <p class="description">The ultimate high-street Tong style malai cha. Sweet, creamy, and made for endless adda</p>
+                    <p class="price">10 <span>৳</span></p>
+                </li>
+
+                <li class="menu-card choco-coffee">
+                    <div class="image-wrapper">
+                        <img src="images/chocolateCoffee.jpg" alt="Chocolate Coffee">
+                    </div>
+                    <h3>Chocolate Coffee</h3>
+                    <p class="description">Bold local espresso whipped with velvety cocoa. Perfect for rainy Dhaka days.</p>
+                    <p class="price">75 <span>৳</span></p>
+                </li>
+
+            </ul>
+        </div>
+    </main>
 
 </body>
 </html>
